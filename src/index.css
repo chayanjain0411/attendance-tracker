@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Fills the areas behind Android's system bars and past the end of the page. */
+html {
+  background-color: var(--color-zinc-50);
+}
